@@ -1,0 +1,44 @@
+# Summer Meeting Notes
+
+## PiElectrical Project Structure
+
+Each staff will be fully in charge of one board that they see from start to production
+
+* Learn Eagle
+* Learn their board
+* Understand the previous iteration of the board if it exists and its flaws
+* Fix the flaws, think of ways to make it better (a stretch)
+* Once board layout is done, generate a BOM of the board, and send to **Sourcing**
+* Send out for Rev A
+* Ask people to help out to fabricate Rev A
+* Creating a simple testing platform to test new boards
+* Software should be developed for the sensors to interface with **Hibike**
+* Talk to **Mechanical** about enclosures 
+* Touch up silkscreen to ready for production
+* Send out Rev B
+* Fabricate and test to make sure it works 100% under student use conditions
+* Touch up silkscreen and finalize enclosures with **Mechanical**
+* Send out final production sized order
+* Compile production BOM and send to **Sourcing**
+* Organize all the components to prep EProd
+* Create a guide to fabricate the board in house for staff
+* Lead a one week EProd session to finish the board (Fab, Enclose, Flash)
+
+## Staff Recruiting/Retention
+
+* Have the repo ready for new staff to tackle head on
+* Let them know they'll be mentored on how to use Eagle and basic EE
+* You'll learn industry electrical engineering tools
+* Learn Github pretty well
+* How to scale production sized orders and lead fabrication
+* Become the specialist on your board and document it
+* Learn to communicate with many different team members at a professional level
+
+## Quick Tips
+
+* Don't Change anything on the board for production
+* When designing the board, remember to find actual parts that exist and add them to the BOM as you populate your schematic
+* Always be thinking about enclosures as you design the board
+* Read all the things provided in the [Useful Links](https://github.com/pioneers/PiElectrical#useful-links) part in the README
+* There's not much room for error, be meticulous and precise
+* Make sure to bond as a team; it's a lot of work and a small food run can really help the team
