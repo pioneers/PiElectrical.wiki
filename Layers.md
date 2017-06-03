@@ -38,7 +38,7 @@
 
 44,45 Drills / Holes - Drills or Holes that go through the board
 
-46. Milling - Special shapes to mill out of the board
+46 Milling - Special shapes to mill out of the board
 
 ### Documentation
 51,52 t/b Docu - Lines serving for documentation purposes only; will not show up on the final board
