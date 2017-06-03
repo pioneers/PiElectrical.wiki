@@ -1,4 +1,4 @@
-## Welcome to the PiElectrical wiki!
+## Welcome to the PiElectrical Wiki!
 
 **Guides:**
 
