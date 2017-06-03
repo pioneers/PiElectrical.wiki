@@ -8,4 +8,6 @@
 
 * [Layers Wiki](https://github.com/pioneers/PiElectrical/wiki/Layers)
 
+* [BOM Guide](https://github.com/pioneers/PiElectrical/wiki/BOM-Building)
+
 * [Summer Meeting Notes](https://github.com/pioneers/PiElectrical/wiki/Summer-Meeting-Notes)
