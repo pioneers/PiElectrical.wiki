@@ -2,27 +2,27 @@
 
 ## PiElectrical Project Structure
 
-Each staff will be fully in charge of one board that they see from start to production
+Each staff will be fully in charge of one board that they see from start to production:
 
-* Learn Eagle
-* Learn their board
-* Understand the previous iteration of the board if it exists and its flaws
-* Fix the flaws, think of ways to make it better (a stretch)
-* Once board layout is done, generate a BOM of the board, and send to **Sourcing**
-* Send out for Rev A
-* Ask people to help out to fabricate Rev A
-* Creating a simple testing platform to test new boards
-* Software should be developed for the sensors to interface with **Hibike**
-* Talk to **Mechanical** about enclosures 
-* Touch up silkscreen to ready for production
-* Send out Rev B
-* Fabricate and test to make sure it works 100% under student use conditions
-* Touch up silkscreen and finalize enclosures with **Mechanical**
-* Send out final production sized order
-* Compile production BOM and send to **Sourcing**
-* Organize all the components to prep EProd
-* Create a guide to fabricate the board in house for staff
-* Lead a one week EProd session to finish the board (Fab, Enclose, Flash)
+1. Learn Eagle
+1. Learn their board
+1. Understand the previous iteration of the board if it exists and its flaws
+1. Fix the flaws, think of ways to make it better (a stretch)
+1. Once board layout is done, generate a BOM of the board, and send to **Sourcing**
+1. Send out for Rev A
+1. Ask people to help out to fabricate Rev A
+1. Creating a simple testing platform to test new boards
+1. Software should be developed for the sensors to interface with **Hibike**
+1. Talk to **Mechanical** about enclosures 
+1. Touch up silkscreen to ready for production
+1. Send out Rev B
+1. Fabricate and test to make sure it works 100% under student use conditions
+1. Touch up silkscreen and finalize enclosures with **Mechanical**
+1. Send out final production sized order
+1. Compile production BOM and send to **Sourcing**
+1. Organize all the components to prep EProd
+1. Create a guide to fabricate the board in house for staff
+1. Lead a one week EProd session to finish the board (Fab, Enclose, Flash)
 
 ## Staff Recruiting/Retention
 
