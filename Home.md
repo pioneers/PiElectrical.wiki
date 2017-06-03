@@ -1,6 +1,6 @@
-Welcome to the PiElectrical wiki!
+## Welcome to the PiElectrical wiki!
 
-Guides: 
+**Guides:**
 
 * [Eagle Overview](https://github.com/pioneers/PiElectrical/wiki/Overview-of-Eagle)
 
