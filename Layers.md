@@ -2,6 +2,7 @@
 
 ## Schematic Layers
 
+Layers on the schemtic don't really matter too much. Turn all of them on so you can see everything.
 
 ## Board Layers
 
