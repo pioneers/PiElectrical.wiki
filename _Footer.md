@@ -1,4 +1,4 @@
-(c) Pioneers In Engineering
+© Pioneers In Engineering
 
 Our designs are open source hardware.
 
