@@ -23,6 +23,8 @@ Each staff will be fully in charge of one board that they see from start to prod
 1. Organize all the components to prep EProd
 1. Create a guide to fabricate the board in house for staff
 1. Lead a one week EProd session to finish the board (Fab, Enclose, Flash)
+1. Documentation! Make demos or small code tid bits for students and staff.
+1. Make the project easy to hand off next year.
 
 ## Staff Recruiting/Retention
 
