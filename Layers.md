@@ -13,9 +13,9 @@ Layers on the schemtic don't really matter too much. Turn all of them on so you 
 **16** Bottom - Bottom layer of copper for routing and planes
 
 ### Connections
-**17** Pads - Through Hole Component Mounts
+**17** Pads - Exposed copper of Top and Bottom layers for component mounting
 
-**18** Vias - Lonely holes that connect layers together
+**18** Vias - Selectively copper plated holes that connect layers together
 
 **19** Unrouted - Unrouted components on the board
 
